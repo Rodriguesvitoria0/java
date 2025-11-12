@@ -8,7 +8,6 @@ body {
 
 body h1 {
     width: 100%;
-    height: 10%;
     text-align: center;
 }
 
@@ -23,7 +22,6 @@ body h1 {
 
 #controle p {
     width: 100%;
-    height: 30%;
     font-weight: 900;
     font-size: 30px;
     text-align: center;
@@ -31,9 +29,6 @@ body h1 {
 
 #controle div {
     width: 100%;
-    height: 70%;
-    font-weight: 900;
-    font-size: 30px;
     text-align: justify;
 }
 
@@ -58,7 +53,8 @@ body h1 {
     width: 200px;
     height: 200px;
     background-color: blue;
-    transition: background-color 0.5s ease; /* transição suave */
+    border-radius: 10px;
+    transition: background-color 0.3s;
 }
 
 .center {
