@@ -54,10 +54,11 @@ body h1 {
     height: 200px;
     background-color: blue;
     border-radius: 10px;
-    transition: background-color 0.3s;
+    transition: background-color 0.25s;
 }
 
 .center {
     width: 50%;
     text-align: center;
 }
+
